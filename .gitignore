@@ -1,0 +1,8 @@
+*.exe
+*.exe.prev
+*.tsv
+*.lock
+__pycache__/
+agy-settings.json
+.DS_Store
+Thumbs.db
