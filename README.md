@@ -4,6 +4,8 @@ Built by [Desk Anvil](https://deskanvil.com/) (free, MIT open source).
 
 Visual polish and a 3-line status bar for Google Antigravity CLI (`agy`) on Windows 11, without modifying `agy.exe`.
 
+![Antigravity CLI Theme & Statusline on Windows 11](assets/preview.png)
+
 ## What it adds
 
 - **3-line status bar (`statusline.py`):**
